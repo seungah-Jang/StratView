@@ -1,0 +1,12 @@
+{
+ "pairs_in": 68960,
+ "tags": {
+  "Explicit": 20865,
+  "Implicit": 34227,
+  "Unrelated": 13868
+ },
+ "pairs_out": 55092,
+ "judgments_out": 440736,
+ "events": 4637,
+ "tickers": 496
+}

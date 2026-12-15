@@ -1,0 +1,4 @@
+# Uncompressed copies are too large for GitHub (100MB limit); use the .gz files
+results_6months_final.json
+events_6months_final.json
+.DS_Store

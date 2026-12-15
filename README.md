@@ -1,0 +1,16 @@
+# StratView main dataset (final)
+
+Main analysis data of the thesis: news from January to June 2023, S&P 500 stocks.
+Built from `../results_6months_typed.json` and `../final_events_6months.json` by keeping only
+linked event–stock pairs (tag = Explicit or Implicit). Unrelated pairs are excluded. No values were changed.
+
+| File | Contents |
+|---|---|
+| `results_6months_final.json` (.gz) | 55,092 event–stock pairs (20,865 Explicit, 34,227 Implicit). Each record has event_id, event_date, event_type, event_title, stock_code, stock_name, tag, and persona_responses: 8 strategy judgments (P1–P8), each with direction (action) and rationale. 440,736 judgments in total. |
+| `events_6months_final.json` (.gz) | 4,637 events with title and description. Join with results on `event_id`. |
+| `meta/counts.json` | Record counts used to check the filtering. |
+| `meta/event_ids.json` | The 4,637 event IDs that appear in the linked pairs. |
+
+Persona IDs: P1 Value, P2 Growth, P3 Momentum, P4 Macro, P5 Event-Driven, P6 Sector, P7 Credit, P8 Short-Bias.
+
+The repository stores the JSON files gzip-compressed. To restore them, run `gunzip -k results_6months_final.json.gz events_6months_final.json.gz`.
