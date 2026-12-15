@@ -15,3 +15,13 @@ linked event–stock pairs (tag = Explicit or Implicit). Unrelated pairs are exc
 Persona IDs: P1 Value, P2 Growth, P3 Momentum, P4 Macro, P5 Event-Driven, P6 Sector, P7 Credit, P8 Short-Bias.
 
 The repository stores the JSON files gzip-compressed. To restore them, run `gunzip -k *.gz`.
+
+## Data sources and terms of use
+
+The stock information cards (`context_cards_final.json`) were computed from public sources:
+SEC EDGAR (quarterly financial statements), FRED (FEDFUNDS, T10Y2Y, BAA10Y, UNRATE), and Yahoo Finance
+through the yfinance library (prices, dividends, indices, Treasury yields, and some fundamentals).
+The cards hold indicators computed at each event date, not raw price histories.
+
+This dataset is shared for research and educational purposes only. It is not affiliated with or endorsed by
+Yahoo, Moody's, or any other data provider. Users are responsible for complying with the terms of use of each source.
